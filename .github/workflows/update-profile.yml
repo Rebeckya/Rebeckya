@@ -27,6 +27,7 @@ jobs:
         run: python scripts/kaprekar.py
 
       - name: Weekly build stats
+        continue-on-error: true
         env:
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: python scripts/build_stats.py
