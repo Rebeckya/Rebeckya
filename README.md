@@ -7,7 +7,7 @@
 **Founder, RAJ HQ LLC · AI Systems & Solutions Development**<br>
 Portland, Oregon · Available remotely and for travel · [RAJhq@outlook.com](mailto:RAJhq@outlook.com)
 
-I design and build AI systems that hold up in real operations: multi-agent architectures, governed automation, evaluation frameworks and an algorithmic trading platform. With seven years leading admissions and business operations, running a sales funnel from first inquiry to enrollment, I build from the business problem outward. I learned engineering by building production systems. My work centers on making increasingly capable AI systems reliable, accountable and commercially viable: preserving context, preventing unauthorized actions, verifying outputs, controlling costs and backing every claim with evidence. Every system I build keeps a human in charge and can be run by its owner without me.
+I design and build AI systems that hold up in real operations: multi-agent architectures, governed automation, evaluation frameworks and an algorithmic trading platform. With seven years leading admissions and business operations, running a sales funnel from first inquiry to enrollment, I build from the business problem outward. I learned engineering by building real systems, from client websites to a governed trading platform. My work centers on making increasingly capable AI systems reliable, accountable and commercially viable: preserving context, preventing unauthorized actions, verifying outputs, controlling costs and backing every claim with evidence. I design every system to keep a human in charge and to run without depending on me.
 
 Most of my repositories are private because they hold client work or proprietary systems. Walkthroughs and demos are available on request.
 
@@ -58,7 +58,7 @@ Six persistent agents (research, opportunity, creative, production, distribution
 ## Engineering approach
 
 - **Separation of duties across models.** Claude drafts specifications and holds project memory. ChatGPT independently reviews architecture and can withhold acceptance, requiring material findings to be resolved before a change proceeds. Claude Code implements, and I approve every merge. No model approves its own work.
-- **Fail-closed guardrails.** Hooks block AI agents from protected files and log every tool call, and a session-start audit verifies the system before work begins.
+- **Fail-closed guardrails.** Pre-execution hooks deny AI agents access to protected files and log tool calls, with known gaps tracked in the decision log. A session-start audit verifies the system before work begins.
 - **Evaluation before trust.** Skills ship only after passing regression suites and independent review.
 - **Decision records.** Material decisions are numbered and hash-chained, so a system's reasoning outlives the conversation that produced it.
 - **Adopt before build.** Native features, APIs and existing tools come first.
