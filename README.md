@@ -13,7 +13,7 @@ Most of my repositories are private because they hold client work or proprietary
 **Contact:** [RAJhq@outlook.com](mailto:RAJhq@outlook.com)
 
 <!-- STATS:START -->
-**Last 7 days:** stats start after the first daily run
+**Last 7 days:** 88 commits across 2 private projects
 <!-- STATS:END -->
 
 <sub>The daily 6174 run and the build stats on this page are updated every morning by a <a href=".github/workflows/update-profile.yml">GitHub Actions workflow</a> I wrote.</sub>
