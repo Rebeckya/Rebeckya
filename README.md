@@ -2,30 +2,21 @@
   <img src="banner.svg" width="100%" alt="RAJ HQ: AI operations for small businesses. Rebecca Johnson, Portland, Oregon. 6174.">
 </p>
 
-# Hi, I'm Rebecca Johnson 👋
+# Hi, I'm Rebecca Johnson
 
 **Founder, RAJ HQ LLC · AI operations for small businesses · Portland, Oregon**
-
-> **Take any four-digit number** with at least two different digits. Arrange the digits largest-first and smallest-first, then subtract. Repeat. You will always reach **6174** within seven steps.
-> Try 3524: 5432 − 2345 = **3087** → 8730 − 0378 = **8352** → 8532 − 2358 = **6174**.
->
-> That's how I build: messy, real-world inputs → a disciplined process → one reliable result.
-
-<!-- KAPREKAR:START -->
-**Today's run (December 6):** 1206 → 6084 → 8172 → 7443 → 3996 → 6264 → 4176 → **6174** (7 steps)
-<!-- KAPREKAR:END -->
 
 I spent seven years leading admissions at a career school, running the sales funnel from first inquiry to enrollment. Along the way I taught myself to build with AI, and I now design and build working AI systems: a governed algorithmic trading platform, a team of AI agents, client websites, and automations for small businesses. Through my company, RAJ HQ LLC, I help local business owners put AI to work in ways they can run themselves.
 
 Most of my repositories are private because they hold client work or proprietary systems. Walkthroughs and demos are available on request.
 
-📫 **Contact:** [RAJhq@outlook.com](mailto:RAJhq@outlook.com)
+**Contact:** [RAJhq@outlook.com](mailto:RAJhq@outlook.com)
 
 <!-- STATS:START -->
 **Last 7 days:** stats start after the first daily run
 <!-- STATS:END -->
 
-<sub>⚙️ The daily 6174 run and the build stats on this page are updated every morning by a <a href=".github/workflows/update-profile.yml">GitHub Actions workflow</a> I wrote.</sub>
+<sub>The daily 6174 run and the build stats on this page are updated every morning by a <a href=".github/workflows/update-profile.yml">GitHub Actions workflow</a> I wrote.</sub>
 
 ## Why business owners work with me
 
@@ -55,6 +46,31 @@ A multi-asset trading system I designed and built, now in its second generation.
 - **Safety first.** Fail-closed guardrails that block an AI coding agent from touching protected files, an audit that runs at the start of every session, and an automated test suite. Nothing advances to paper trading until it passes a formal validation gate.
 - **Several AI systems, each with one job.** ChatGPT reviews architecture, Claude holds review and project memory, and Claude Code executes. I'm the only one who approves.
 - **Stack:** Python, SQLite, Polygon and Alpaca market-data APIs, Streamlit, Telegram, GitHub Actions, Claude Code hooks and skills.
+
+## Why 6174?
+
+> **Start with any four-digit number** that has at least two different digits. Sort its digits high-to-low and low-to-high, subtract, and repeat. You'll always land on **6174**, in seven steps or fewer.
+>
+> That's why 6174 is in my brand: wherever your business starts, a clear process gets you to a result you can count on.
+
+<!-- KAPREKAR:START -->
+**Today's date (12/06), run through the same steps: it reaches 6174 in 7 steps.**
+
+<details>
+<summary>See the math</summary>
+
+| Start | Largest first | − Smallest first | = Result |
+|---|---|---|---|
+| 1206 | 6210 | 0126 | 6084 |
+| 6084 | 8640 | 0468 | 8172 |
+| 8172 | 8721 | 1278 | 7443 |
+| 7443 | 7443 | 3447 | 3996 |
+| 3996 | 9963 | 3699 | 6264 |
+| 6264 | 6642 | 2466 | 4176 |
+| 4176 | 7641 | 1467 | **6174** ✓ |
+
+</details>
+<!-- KAPREKAR:END -->
 
 ## AI agent systems
 
