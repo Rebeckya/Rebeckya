@@ -10,7 +10,13 @@ I spent seven years leading admissions at a career school, running the sales fun
 
 Most of my repositories are private because they hold client work or proprietary systems. Walkthroughs and demos are available on request.
 
-**Contact:** [RAJhq@outlook.com](mailto:RAJhq@outlook.com)
+**Contact:** [RAJhq@outlook.com](mailto:RAJhq@outlook.com) · Based in Portland, Oregon · **Available remotely and for travel**
+
+**Currently**
+- Launching RAJ HQ LLC and taking on my first small-business clients in the Portland area
+- Getting RAJ 6174 to paper trading
+- Preparing for the Claude Certified Architect exam
+- Building Chasing Daisy, an AI-run brand around my dog
 
 <!-- STATS:START -->
 **Last 7 days:** 88 commits across 2 private projects
@@ -113,8 +119,9 @@ flowchart LR
 
 **Business:** sales and admissions funnels · lead conversion · Instagram and content · branding · Shopify · websites, DNS and SEO (Cloudflare, Porkbun, SiteGround)
 
-## How I work
+## What I've learned building with AI
 
-- The owner approves; AI executes. Nothing goes live without sign-off.
-- Use the tools a business already has before building anything custom.
-- Write every decision down, so the business owns its system instead of depending on me.
+- **AI makes building fast, so guardrails matter more, not less.** My most important code is the code that stops an AI from doing the wrong thing.
+- **Write every decision down.** A decision log turns "why did we do this?" into a two-minute answer instead of a mystery.
+- **The owner approves; AI executes.** Nothing goes live without a human sign-off.
+- **Start with what the business already uses.** The best system is the one the team will actually open tomorrow.
