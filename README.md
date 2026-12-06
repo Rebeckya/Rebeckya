@@ -1,22 +1,20 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="RAJ HQ: AI operations for small businesses. Rebecca Johnson, Portland, Oregon. 6174.">
+  <img src="banner.svg" width="100%" alt="RAJ HQ: AI systems and business solutions. Rebecca Johnson, Portland, Oregon. 6174.">
 </p>
 
-# Hi, I'm Rebecca Johnson
+# Rebecca Johnson
 
-**Founder, RAJ HQ LLC · AI operations for small businesses · Portland, Oregon**
+**Founder, RAJ HQ LLC · AI Systems & Solutions Development**<br>
+Portland, Oregon · Available remotely and for travel · [RAJhq@outlook.com](mailto:RAJhq@outlook.com)
 
-I spent seven years leading admissions at a career school, running the sales funnel from first inquiry to enrollment. Along the way I taught myself to build with AI, and I now design and build working AI systems: a governed algorithmic trading platform, a team of AI agents, client websites, and automations for small businesses. Through my company, RAJ HQ LLC, I help local business owners put AI to work in ways they can run themselves.
+I design and build AI systems that hold up in real operations: multi-agent architectures, governed automation, evaluation frameworks and an algorithmic trading platform. With seven years leading admissions and business operations, running a sales funnel from first inquiry to enrollment, I build from the business problem outward. I learned engineering by building production systems. My work centers on making increasingly capable AI systems reliable, accountable and commercially viable: preserving context, preventing unauthorized actions, verifying outputs, controlling costs and backing every claim with evidence. Every system I build keeps a human in charge and can be run by its owner without me.
 
 Most of my repositories are private because they hold client work or proprietary systems. Walkthroughs and demos are available on request.
 
-**Contact:** [RAJhq@outlook.com](mailto:RAJhq@outlook.com) · Based in Portland, Oregon · **Available remotely and for travel**
-
 **Currently**
-- Launching RAJ HQ LLC and taking on my first small-business clients in the Portland area
+- Growing RAJ HQ's small-business client base
 - Getting RAJ 6174 to paper trading
 - Preparing for the Claude Certified Architect exam
-- Building Chasing Daisy, an AI-run brand around my dog
 
 <!-- STATS:START -->
 **Last 7 days:** 88 commits across 2 private projects
@@ -24,40 +22,64 @@ Most of my repositories are private because they hold client work or proprietary
 
 <sub>The daily 6174 run and the build stats on this page are updated every morning by a <a href=".github/workflows/update-profile.yml">GitHub Actions workflow</a> I wrote.</sub>
 
-## Why business owners work with me
+## Selected engineering evidence
 
-- **Self-taught, so I explain it plainly.** I learned AI and software by building real systems, not in a classroom. I remember what starting from zero feels like, so I teach without jargon and meet owners where they are.
-- **I listen for the real problem.** Seven years in admissions taught me to hear what people need before they can name it: the call that went to voicemail, the lead nobody followed up with, the client who quietly stopped booking.
-- **I build for the owner, not for me.** Every system goes into the owner's own accounts, is written down, and is taught to the team, so they can run it without me.
-- **I support what I build.** I check in, fix what breaks, and adjust as the business changes.
+| **147** | **229 / 229** | **388** | **6** |
+|:---:|:---:|:---:|:---:|
+| merged pull requests<br>RAJ 6174 v2 | regression tests passing<br>RAJ Creative | research and training records<br>RAJ Creative | specialized agent roles<br>Chasing Daisy architecture |
 
-## What I help small businesses with
+<sub>Point-in-time figures as of December 2026, taken from the private repositories. The commit count above updates automatically.</sub>
 
-Every business moves through four phases: a **spark**, a **breakthrough**, **momentum**, and the **stall** that calls for a reset. The four colors at the top of this page stand for those phases. The stall is where I come in.
+## Featured systems
 
-- **More leads, fewer lost:** lead tracking and automatic follow-up, so inquiries turn into bookings.
-- **Bringing clients back:** finding lapsed customers and running reactivation campaigns.
-- **Websites that the owner owns:** builds, migrations, domains, DNS, email and SEO, set up in the owner's own accounts.
-- **Social media and content:** Instagram planning, content workflows and brand identity.
-- **AI the team can keep using:** simple tools and written procedures, so the system keeps working without me.
+### RAJ 6174: governed algorithmic trading
+`Advanced development and validation`
 
----
+- **Version 1:** a 32-instrument watchlist across equities and crypto, live market-data ingestion, a scanner and dashboards, Telegram alerting and automated paper-trade sync.
+- **Version 2:** a clean-room rebuild with a ratified architecture, a numbered, hash-chained decision log, and 147 merged pull requests on a protected main branch with required CI checks.
+- **Safety model:** fail-closed agent guardrails, a session-start alignment audit, and a formal out-of-sample validation gate before paper trading. The shadow engine has run on live market data.
 
-## Featured: RAJ 6174, a governed algorithmic trading system
+### RAJ Creative: AI creative direction and production
+`Implemented framework · ongoing training and validation`
 
-A multi-asset trading system I designed and built, now in its second generation. Named for Kaprekar's constant (6174).
+- **Separated roles:** a Creative Director (v2.68) makes creative and production decisions, a Project Manager (v1.3.3) governs training, cost and recovery, and quality review is independent. No component approves its own work.
+- **Multi-tool production:** directs Runway, Adobe Creative Cloud, CapCut, DaVinci Resolve and Nano Banana, selecting models by comparative tests on real outputs.
+- **Evidence over claims:** 388 numbered research and training records, a 16-module Runway curriculum, 229 of 229 regression tests passing, and executable preflight checks that stop bad production plans before any credits are spent.
 
-- **Built from scratch, twice.** Version 1 grew into a full working system: a 32-ticker watchlist across stocks and crypto, live market-data feeds, a scanner, dashboards, a Telegram alert bot and automated paper-trade syncing. Version 2 is a clean rebuild with stronger engineering controls, and its shadow engine has run on live market data.
-- **Run like an engineering team.** A written architecture, a numbered decision log with hash-chained integrity, 80+ merged pull requests on a protected main branch, required CI checks and pre-commit hooks.
-- **Safety first.** Fail-closed guardrails that block an AI coding agent from touching protected files, an audit that runs at the start of every session, and an automated test suite. Nothing advances to paper trading until it passes a formal validation gate.
-- **Several AI systems, each with one job.** ChatGPT reviews architecture, Claude holds review and project memory, and Claude Code executes. I'm the only one who approves.
-- **Stack:** Python, SQLite, Polygon and Alpaca market-data APIs, Streamlit, Telegram, GitHub Actions, Claude Code hooks and skills.
+### Chasing Daisy: multi-agent content and commerce
+`Agent architecture · early implementation`
+
+Six persistent agents (research, opportunity, creative, production, distribution and a manager) built around my dog, Daisy. They hand off work through a shared system of record rather than chat, hold only the credentials their jobs need, and pass two human approval gates before anything publishes.
+
+<p align="center">
+  <img src="chasing-daisy-agents.svg" width="100%" alt="Chasing Daisy AI team: Research and Learning, Opportunity, Rebecca approves, Creative, Production, Rebecca approves, Distribution and Insights; results feed back to Research. A Manager agent watches priorities, gaps and drift.">
+</p>
+
+## Engineering approach
+
+- **Separation of duties across models.** Claude drafts specifications and holds project memory. ChatGPT independently reviews architecture and can withhold acceptance, requiring material findings to be resolved before a change proceeds. Claude Code implements, and I approve every merge. No model approves its own work.
+- **Fail-closed guardrails.** Hooks block AI agents from protected files and log every tool call, and a session-start audit verifies the system before work begins.
+- **Evaluation before trust.** Skills ship only after passing regression suites and independent review.
+- **Decision records.** Material decisions are numbered and hash-chained, so a system's reasoning outlives the conversation that produced it.
+- **Adopt before build.** Native features, APIs and existing tools come first.
+
+## For small businesses
+
+Through RAJ HQ, I bring the same discipline to local businesses: **lead capture and automatic follow-up**, **win-back campaigns for lapsed clients**, **websites and email moved into accounts the owner controls**, and **AI-assisted content and creative production** with an approval step. Every system lives in the owner's accounts, is documented and is taught to the team. I explain things plainly, and I support what I build.
+
+## Client work
+
+- **Moving company platform** · `client implementation`: booking, dispatch and marketing for a labor-only mover serving Portland Metro, Southwest Washington and the Willamette Valley. TypeScript on Vercel, built with OpenAI Codex. [elitelaborandmoving.com](https://elitelaborandmoving.com)
+- **Admissions data cleanup** · `business operations`: reconciled a career school's booking records into lead-to-tour numbers leadership could trust.
+- **Website and email migration** · `client implementation`: moved a therapist's site, domain, DNS and email off a vendor into accounts she owns, then took over her SEO.
+- **Brand identity** · `client work`: a premium identity for a boutique bookkeeping and business-systems firm.
+- **Med spa retention toolkit** · `in development`: a booking export becomes a one-page lost-revenue report and compliance-checked reactivation campaigns.
 
 ## Why 6174?
 
 > **Start with any four-digit number** that has at least two different digits. Sort its digits high-to-low and low-to-high, subtract, and repeat. You'll always land on **6174**, in seven steps or fewer.
 >
-> That's why 6174 is in my brand: wherever your business starts, a clear process gets you to a result you can count on.
+> That's why 6174 is in my brand: wherever a business starts, a clear process gets it to a result it can count on.
 
 <!-- KAPREKAR:START -->
 **Today's date (12/06), run through the same steps: it reaches 6174 in 7 steps.**
@@ -78,50 +100,9 @@ A multi-asset trading system I designed and built, now in its second generation.
 </details>
 <!-- KAPREKAR:END -->
 
-## AI agent systems
+## Stack
 
-- **Chasing Daisy:** an AI-run media and commerce brand built around my dog, Daisy. I designed six AI "employees" (research, opportunity, creative, production, distribution and a manager) that share one system of record. They work behind owner approval gates with least-privilege access, and they learn new skills from video and web research. Architecture complete; build starting on Shopify.
-- **RAJ Creative Director:** an AI creative-direction skill trained lesson by lesson from a written curriculum. An offline evaluation suite checks each release (155 of 155 tests passing in the latest release candidate).
-
-**How the Chasing Daisy AI team works:**
-
-```mermaid
-flowchart LR
-  subgraph MGR["Manager: watches priorities, gaps and drift"]
-    direction LR
-    RL["Research &<br/>Learning"]:::spark --> OP["Opportunity"]:::spark
-    OP -->|"✔ Rebecca<br/>approves idea"| CR["Creative"]:::breakthrough
-    CR --> PR["Production"]:::breakthrough
-    PR -->|"✔ Rebecca<br/>approves post"| DI["Distribution<br/>& Insights"]:::momentum
-    DI -.->|"results teach the team"| RL
-  end
-  classDef spark fill:#EE904D,stroke:#EE904D,color:#0B1016
-  classDef breakthrough fill:#52C1A5,stroke:#52C1A5,color:#0B1016
-  classDef momentum fill:#5899F3,stroke:#5899F3,color:#0B1016
-  style MGR fill:#DC578014,stroke:#DC5780,stroke-width:2px,color:#DC5780
-```
-
-## Small-business work
-
-- **Moving company platform:** booking, dispatch and marketing for a labor-only moving company serving Portland Metro, Southwest Washington and the Willamette Valley. TypeScript on Vercel, built with OpenAI Codex. [elitelaborandmoving.com](https://elitelaborandmoving.com)
-- **Admissions lead tracker:** cleaned up a career school's admissions data. I removed test entries and duplicate bookings to get one verified count of real prospects, so leadership had lead-to-tour numbers they could trust.
-- **Med spa retention toolkit** (in development): turns a booking export into a one-page lost-revenue report, then runs reactivation campaigns that pass a compliance check before anything sends.
-- **Website and SEO transition:** moved a therapist's website, domain, DNS and email away from a vendor and into accounts she owns, then took over her SEO.
-- **Brand and web:** a logo and brand redesign for a digital agency, and a website for an accounting firm (in progress).
-
-## Skills
-
-**AI:** ChatGPT · OpenAI Codex · Claude · Claude Code (hooks, skills, subagents) · multi-agent design · MCP connectors · prompt and skill engineering with evaluation suites
-
-**Building:** Python · TypeScript · SQLite · Git and GitHub (pull requests, protected branches, CI) · PowerShell · Vercel · REST APIs
-
-**Data and automation:** Google Sheets · data cleanup and reconciliation · dashboards · Telegram bots · workflow automation
-
-**Business:** sales and admissions funnels · lead conversion · Instagram and content · branding · Shopify · websites, DNS and SEO (Cloudflare, Porkbun, SiteGround)
-
-## What I've learned building with AI
-
-- **AI makes building fast, so guardrails matter more, not less.** My most important code is the code that stops an AI from doing the wrong thing.
-- **Write every decision down.** A decision log turns "why did we do this?" into a two-minute answer instead of a mystery.
-- **The owner approves; AI executes.** Nothing goes live without a human sign-off.
-- **Start with what the business already uses.** The best system is the one the team will actually open tomorrow.
+**AI:** ChatGPT · OpenAI Codex · Claude · Claude Code (hooks, skills, subagents) · MCP · multi-agent design · evaluation suites<br>
+**Creative:** Runway · Adobe Creative Cloud · CapCut · DaVinci Resolve · Nano Banana<br>
+**Engineering:** Python · TypeScript · SQLite · GitHub Actions and CI · REST APIs · Vercel · PowerShell<br>
+**Business:** sales and admissions funnels · Google Sheets · Shopify · websites, DNS and SEO
