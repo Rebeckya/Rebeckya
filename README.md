@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="RAJ HQ: AI systems and business solutions. Rebecca Johnson, Portland, Oregon. 6174.">
+  <img src="banner.png" width="100%" alt="RAJ HQ: AI Systems &amp; Business Solutions">
 </p>
 
 # Rebecca Johnson
