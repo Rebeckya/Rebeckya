@@ -27,7 +27,7 @@ Most of my repositories are private because they hold client work or proprietary
 - Preparing for the Claude Certified Architect – Foundations exam
 
 <!-- STATS:START -->
-**Last 7 days:** 88 commits across 2 private projects
+**Last 7 days:** 83 commits across 2 private projects
 <!-- STATS:END -->
 
 <sub>The build stats above are updated automatically by a <a href=".github/workflows/update-profile.yml">GitHub Actions workflow</a> I built with AI assistance.</sub>
