@@ -50,13 +50,14 @@ Safe, cost-aware and private by design, with the owner approving anything before
 
 All in progress. Clients are described by business type only.
 
-| Project | What it is | Status |
-|:--|:--|:--|
-| **Booking and dispatch platform** | Crew assignment, dispatch scheduling, a crew mobile app, customer job pages and test-mode payments for a local moving business. TypeScript on Vercel, built with OpenAI Codex. | ![In development](https://img.shields.io/badge/In_development-d29922?style=flat-square) |
-| **Med spa retention toolkit** | Turns a booking export into a one-page lost-revenue report, and runs reactivation campaigns that pass a compliance guardrail before anything sends. | ![In development](https://img.shields.io/badge/In_development-d29922?style=flat-square) |
-| **Domain and DNS migration** | Migrating a practice's domain and DNS into the owner's own accounts, with hosting and SEO managed by RAJ HQ. | ![In progress](https://img.shields.io/badge/In_progress-d29922?style=flat-square) |
-| **Brand identity** | Developing a brand identity for a boutique bookkeeping and business-systems firm. | ![In progress](https://img.shields.io/badge/In_progress-d29922?style=flat-square) |
-| **Website** | Building a website for an accounting business. | ![In progress](https://img.shields.io/badge/In_progress-d29922?style=flat-square) |
+<table>
+  <tr><th align="left">Project</th><th align="left">What it is</th><th align="left" width="150">Status</th></tr>
+  <tr><td><b>Booking and dispatch platform</b></td><td>Crew assignment, dispatch scheduling, a crew mobile app, customer job pages and test-mode payments for a local moving business. TypeScript on Vercel, built with OpenAI Codex.</td><td width="150"><img src="https://img.shields.io/badge/In_development-d29922?style=flat-square" alt="In development"></td></tr>
+  <tr><td><b>Med spa retention toolkit</b></td><td>Turns a booking export into a one-page lost-revenue report, and runs reactivation campaigns that pass a compliance guardrail before anything sends.</td><td width="150"><img src="https://img.shields.io/badge/In_development-d29922?style=flat-square" alt="In development"></td></tr>
+  <tr><td><b>Domain and DNS migration</b></td><td>Migrating a practice's domain and DNS into the owner's own accounts, with hosting and SEO managed by RAJ HQ.</td><td width="150"><img src="https://img.shields.io/badge/In_progress-d29922?style=flat-square" alt="In progress"></td></tr>
+  <tr><td><b>Brand identity</b></td><td>Developing a brand identity for a boutique bookkeeping and business-systems firm.</td><td width="150"><img src="https://img.shields.io/badge/In_progress-d29922?style=flat-square" alt="In progress"></td></tr>
+  <tr><td><b>Website</b></td><td>Building a website for an accounting business.</td><td width="150"><img src="https://img.shields.io/badge/In_progress-d29922?style=flat-square" alt="In progress"></td></tr>
+</table>
 
 ## Featured systems
 
