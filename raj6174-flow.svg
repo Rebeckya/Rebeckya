@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="RAJ 6174 change control: Claude drafts the specification, ChatGPT reviews it independently, Rebecca signs, Claude Code executes, a program checks the evidence, Rebecca merges to the protected main branch. A failed check stops the work and returns it to the specification. Every decision is recorded in a hash-chained log.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e0f11"/>
+      <stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b717a"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1198" height="418" rx="14" fill="url(#bg)" stroke="#2b2e33" stroke-width="1.5"/>
+
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="42" y="50" font-size="15"><tspan letter-spacing="2" fill="#4f8ef7" font-weight="600">CHANGE CONTROL</tspan><tspan fill="#7f858d" dx="10">·  no model approves its own work, and nothing merges without my signature</tspan></text>
+  </g>
+
+  <!-- connectors -->
+  <g stroke="#6b717a" stroke-width="1.5" fill="none">
+    <path d="M174 150 H200" marker-end="url(#arrow)"/>
+    <path d="M338 150 H364" marker-end="url(#arrow)"/>
+    <path d="M502 150 H528" marker-end="url(#arrow)"/>
+    <path d="M666 150 H692" marker-end="url(#arrow)"/>
+    <path d="M830 150 H856" marker-end="url(#arrow)"/>
+    <path d="M994 150 H1020" marker-end="url(#arrow)"/>
+    <path d="M764 236 V296 H108 V222" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- boxes: x = 42 + i*164, width 132 -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g>
+      <rect x="42" y="114" width="132" height="72" rx="10" fill="#16181c" stroke="#3a3f46" stroke-width="1.5"/>
+      <text x="108" y="145" font-size="15" font-weight="600" fill="#e6e8eb">Claude drafts</text>
+      <text x="108" y="165" font-size="15" font-weight="600" fill="#e6e8eb">the spec</text>
+      <text x="108" y="208" font-size="13.5" fill="#8b9199">hash-bound</text>
+    </g>
+    <g>
+      <rect x="206" y="114" width="132" height="72" rx="10" fill="#16181c" stroke="#3a3f46" stroke-width="1.5"/>
+      <text x="272" y="145" font-size="15" font-weight="600" fill="#e6e8eb">ChatGPT</text>
+      <text x="272" y="165" font-size="15" font-weight="600" fill="#e6e8eb">reviews</text>
+      <text x="272" y="208" font-size="13.5" fill="#8b9199">can withhold</text>
+      <text x="272" y="226" font-size="13.5" fill="#8b9199">acceptance</text>
+    </g>
+    <g>
+      <rect x="370" y="114" width="132" height="72" rx="10" fill="#4f8ef7" fill-opacity="0.16" stroke="#4f8ef7" stroke-width="2"/>
+      <text x="436" y="145" font-size="15" font-weight="600" fill="#ffffff">Rebecca</text>
+      <text x="436" y="165" font-size="15" font-weight="600" fill="#ffffff">signs</text>
+      <text x="436" y="208" font-size="13.5" fill="#8fb6fb">human approval</text>
+    </g>
+    <g>
+      <rect x="534" y="114" width="132" height="72" rx="10" fill="#16181c" stroke="#3a3f46" stroke-width="1.5"/>
+      <text x="600" y="145" font-size="15" font-weight="600" fill="#e6e8eb">Claude Code</text>
+      <text x="600" y="165" font-size="15" font-weight="600" fill="#e6e8eb">executes</text>
+      <text x="600" y="208" font-size="13.5" fill="#8b9199">approved action</text>
+      <text x="600" y="226" font-size="13.5" fill="#8b9199">by action</text>
+    </g>
+    <g>
+      <rect x="698" y="114" width="132" height="72" rx="10" fill="#16181c" stroke="#3a3f46" stroke-width="1.5"/>
+      <text x="764" y="145" font-size="15" font-weight="600" fill="#e6e8eb">Program checks</text>
+      <text x="764" y="165" font-size="15" font-weight="600" fill="#e6e8eb">the evidence</text>
+      <text x="764" y="208" font-size="13.5" fill="#8b9199">output and</text>
+      <text x="764" y="226" font-size="13.5" fill="#8b9199">file hashes</text>
+    </g>
+    <g>
+      <rect x="862" y="114" width="132" height="72" rx="10" fill="#4f8ef7" fill-opacity="0.16" stroke="#4f8ef7" stroke-width="2"/>
+      <text x="928" y="145" font-size="15" font-weight="600" fill="#ffffff">Rebecca</text>
+      <text x="928" y="165" font-size="15" font-weight="600" fill="#ffffff">merges</text>
+      <text x="928" y="208" font-size="13.5" fill="#8fb6fb">human approval</text>
+    </g>
+    <g>
+      <rect x="1026" y="114" width="132" height="72" rx="10" fill="#16181c" stroke="#c3c7cd" stroke-width="1.5"/>
+      <text x="1092" y="145" font-size="15" font-weight="600" fill="#e6e8eb">Protected</text>
+      <text x="1092" y="165" font-size="15" font-weight="600" fill="#e6e8eb">main branch</text>
+      <text x="1092" y="208" font-size="13.5" fill="#8b9199">CI, tests and</text>
+      <text x="1092" y="226" font-size="13.5" fill="#8b9199">secret scan</text>
+    </g>
+
+    <text x="436" y="322" font-size="15" fill="#c9a24a">Missing evidence or a failed check stops the work. It goes back for a fix, never forward (fail closed)</text>
+  </g>
+
+  <!-- decision log band -->
+  <rect x="42" y="350" width="1116" height="44" rx="10" fill="#111317" stroke="#2b2e33" stroke-width="1.2"/>
+  <g fill="none" stroke="#8b9199" stroke-width="1.4">
+    <rect x="62" y="362" width="14" height="20" rx="2"/>
+    <path d="M66 368 H72 M66 372 H72 M66 376 H70"/>
+  </g>
+  <text x="90" y="377" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c3c7cd">Every material decision is numbered and recorded in a hash-chained decision log, so the reasoning outlives the conversation.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Engineering evidence: 147 merged pull requests, 1,365 automated tests passing, 229 of 229 regression tests passing, 388 research and training records">
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f3f5"/>
+      <stop offset="0.55" stop-color="#c3c7cd"/>
+      <stop offset="1" stop-color="#8d939b"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e0f11"/>
+      <stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="208" rx="14" fill="url(#bg)" stroke="#2b2e33" stroke-width="1.5"/>
+  <g stroke="#23262b" stroke-width="1.2" fill="none">
+    <path d="M14 24 H110 L126 36 H176"/>
+    <path d="M1186 196 H1132 L1120 188"/>
+    <path d="M14 190 H46 L58 180"/>
+    <path d="M1186 24 H1150 L1138 34"/>
+  </g>
+  <g fill="#2f3339">
+    <circle cx="176" cy="36" r="3"/><circle cx="1120" cy="188" r="3"/>
+    <circle cx="58" cy="180" r="3"/><circle cx="1138" cy="34" r="3"/>
+  </g>
+  <g stroke="#2b2e33" stroke-width="1.2">
+    <line x1="300" y1="44" x2="300" y2="166"/>
+    <line x1="600" y1="44" x2="600" y2="166"/>
+    <line x1="900" y1="44" x2="900" y2="166"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="60" fill="url(#silver)" text-anchor="middle">
+    <text x="150" y="112">147</text>
+    <text x="450" y="112">1,365</text>
+    <text x="750" y="112">229/229</text>
+    <text x="1050" y="112">388</text>
+  </g>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g font-size="19" fill="#d0d3d8">
+      <text x="150" y="146">merged pull requests</text>
+      <text x="450" y="146">automated tests passing</text>
+      <text x="750" y="146">regression tests passing</text>
+      <text x="1050" y="146">research and training records</text>
+    </g>
+    <g font-size="14" fill="#7f858d" letter-spacing="1.5">
+      <text x="150" y="170">RAJ 6174 v2</text>
+      <text x="450" y="170">RAJ 6174 v2</text>
+      <text x="750" y="170">RAJ CREATIVE DIRECTOR</text>
+      <text x="1050" y="170">RAJ CREATIVE</text>
+    </g>
+  </g>
+</svg>
