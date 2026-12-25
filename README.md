@@ -26,7 +26,7 @@ Seven years in admissions at a private esthetics school, guiding prospective stu
 - Preparing for the Claude Certified Architect – Foundations exam
 
 <!-- STATS:START -->
-**Last 7 days:** 235 commits across 2 private projects
+**Last 7 days:** 176 commits across 2 private projects
 <!-- STATS:END -->
 
 <sub>The build stats above are updated automatically by a <a href=".github/workflows/update-profile.yml">GitHub Actions workflow</a> I built with AI assistance.</sub>
